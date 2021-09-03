@@ -32,3 +32,21 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
 exec $SHELL
 ```
+You should now be able to run the `rbenv` command to set a global install of ruby. You can list the available versions for install with:
+```
+rbenv install --list
+```
+Then install the desired version and set it as your global ruby
+```
+rbenv install 2.7.4
+rbenv global 2.7.4
+```
+After ruby installs you should be able to use the Gem command to install a global version of rails
+```
+Gem install rails
+```
+And that's it! You should be able to use the `rails` command to start a new project. If not, try running:
+```
+rbenv rehash
+```
+then try rails again. 
