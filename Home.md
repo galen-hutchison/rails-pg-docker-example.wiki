@@ -7,3 +7,4 @@ Welcome to the rails-pg-docker-example wiki!
 - dockerizing app
 - securing app
 - deploying app
+- setting up routes for different relationships: many-to-one many-to-many, etc
